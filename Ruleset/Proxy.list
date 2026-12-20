@@ -6,3 +6,8 @@ DOMAIN-SUFFIX,trakt.tv
 DOMAIN-SUFFIX,tmdb.org
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,thetvdb.com
+
+# Tailscale 控制面 / 登录 / 官网
+DOMAIN,login.tailscale.com
+DOMAIN,controlplane.tailscale.com
+DOMAIN,api.tailscale.com

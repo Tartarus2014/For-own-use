@@ -1,4 +1,0 @@
-# Tailscale 控制面 / 登录 / 官网
-DOMAIN,login.tailscale.com
-DOMAIN,controlplane.tailscale.com
-DOMAIN,api.tailscale.com
