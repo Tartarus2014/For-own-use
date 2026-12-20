@@ -1,5 +1,3 @@
-# Tailscale 回家
-
 # > Tailscale MagicDNS 域名
 DOMAIN-SUFFIX,ts.net
 # > Tailscale 回家子网路由
