@@ -1,3 +1,6 @@
+# > Tailscale 中继与直连打洞
+DOMAIN-WILDCARD,derp*.tailscale.com
+
 # > Tailscale MagicDNS 域名
 DOMAIN-SUFFIX,ts.net
 
@@ -9,7 +12,3 @@ IP-CIDR,192.168.2.0/24,no-resolve
 # > Tailscale 虚拟网段
 IP-CIDR,100.64.0.0/10,no-resolve
 IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
-
-# > Tailscale 中继与直连打洞
-DOMAIN-WILDCARD,derp*.tailscale.com
-DEST-PORT,41641
