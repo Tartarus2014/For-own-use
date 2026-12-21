@@ -1,6 +1,3 @@
-# > Tailscale 中继与直连打洞
-DOMAIN-WILDCARD,derp*.tailscale.com
-
 # > Tailscale MagicDNS 域名
 DOMAIN-SUFFIX,ts.net
 
