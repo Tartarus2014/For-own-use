@@ -7,3 +7,6 @@ IP-CIDR,192.168.2.0/24,no-resolve
 # > Tailscale 虚拟网段
 IP-CIDR,100.64.0.0/10,no-resolve
 IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
+
+DOMAIN-WILDCARD,derp*.tailscale.com
+DEST-PORT,41641
